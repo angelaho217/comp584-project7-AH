@@ -1,1 +1,1 @@
-# comp584-project7-AH
+# Project 7 Advent of Code 2020
